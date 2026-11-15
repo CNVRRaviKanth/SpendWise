@@ -1,0 +1,32 @@
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Python
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+backend/spendwise.db
+backend/.env
+backend/.env.example
+
+*.pyc
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+api_design_principles.md
+SpendWise Architecture.png
