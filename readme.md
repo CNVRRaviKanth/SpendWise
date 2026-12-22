@@ -56,21 +56,6 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Create a `backend/.env` file with your configuration:
-
-```env
-DATABASE_URL=postgresql://postgres:postgres@localhost:5432/spendwise
-SECRET_KEY=your_jwt_secret_key
-GROQ_API_KEY=your_groq_api_key
-
-# Optional: SMTP settings for budget alert emails
-SMTP_SERVER=smtp.gmail.com
-SMTP_PORT=587
-SMTP_USERNAME=your-email@gmail.com
-SMTP_PASSWORD=your-app-password
-SENDER_EMAIL=your-email@gmail.com
-```
-
 Run the FastAPI server:
 
 ```bash
